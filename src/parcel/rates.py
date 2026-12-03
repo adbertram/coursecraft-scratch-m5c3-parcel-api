@@ -1,4 +1,4 @@
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 
 GROUND_RATES = {
     "standard": Decimal("5.85"),
